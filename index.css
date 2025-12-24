@@ -1,0 +1,14 @@
+/* 
+  NOTE: Since we are using the Tailwind CDN in index.html for the preview to work,
+  we comment out the @tailwind directives below to avoid browser syntax errors.
+  If you move to a local Vite build process later, you can uncomment these.
+*/
+
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */
+
+body {
+  background-color: #f8fafc;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}

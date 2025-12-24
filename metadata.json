@@ -1,0 +1,5 @@
+{
+  "name": "播客共鸣可视化 1.0.0",
+  "description": "Data visualization for the podcast 'Nobody Knows' (无人知晓) by Meng Yan, analyzing the impact of key quotes based on timestamps and user comments.",
+  "requestFramePermissions": []
+}
